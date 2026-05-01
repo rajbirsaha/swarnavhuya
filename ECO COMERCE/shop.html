@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - Swarna Chuya Gold Plated Jewelry</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="shop">
+    <header id="site-header"></header>
+
+    <main class="section container">
+      <h1 class="section-title">Shop Jewelry</h1>
+      <div class="filters">
+        <div class="filter-item">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option>All</option>
+            <option>Necklace</option>
+            <option>Earrings</option>
+            <option>Bangles</option>
+            <option>Rings</option>
+          </select>
+        </div>
+        <div class="filter-item">
+          <label for="priceFilter">Price Range</label>
+          <select id="priceFilter">
+            <option value="0">All Prices</option>
+            <option value="1200">Under 1200</option>
+            <option value="1800">Under 1800</option>
+            <option value="2600">Under 2600</option>
+          </select>
+        </div>
+      </div>
+      <div id="shop-products" class="grid product-grid"></div>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
